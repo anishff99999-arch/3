@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Vavasiya AI</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_avatar">Avatar</string>
+    <string name="nav_hub">Studio</string>
+    <string name="assistant_service_channel_name">Vavasiya Assistant</string>
+    <string name="assistant_service_channel_desc">Keeps the optional floating AI orb active while enabled by the user.</string>
+    <string name="assistant_service_title">Vavasiya AI is ready</string>
+    <string name="assistant_service_text">Tap to open your personal AI assistant or stop the floating orb.</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_open">Open</string>
+    <string name="companion_disclosure">Virtual AI companion — not a real human person.</string>
+</resources>

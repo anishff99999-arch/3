@@ -1,0 +1,6 @@
+{
+  "name": "Vavasiya AI",
+  "description": "Personal AI assistant with Hindi/English voice, animated 3D avatar & orb, companion mode, coding studio, website builder, document intelligence, and smart Android controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
